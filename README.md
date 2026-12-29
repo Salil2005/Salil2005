@@ -18,7 +18,7 @@ Building reliable web applications, backend services, and AI-powered solutions.
 
 ## About Me
 
-I'm a Computer Engineering student at **SGSITS Indore**, interested in software engineering, full-stack development, backend systems, and practical AI applications.
+I'm a software developer focused on building full-stack applications, reliable backend systems, and AI-powered solutions.
 
 I enjoy understanding how systems work, solving engineering problems, and building applications that are maintainable and useful.
 
