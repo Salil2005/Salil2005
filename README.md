@@ -105,18 +105,15 @@ A carbon footprint tracking application designed to help users record activities
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Salil2005&show_icons=true&hide_border=true&bg_color=f5f4ef&title_color=2b2a26&icon_color=c96442&text_color=2b2a26" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Salil2005&layout=compact&hide_border=true&bg_color=f5f4ef&title_color=2b2a26&text_color=2b2a26" />
-
-<img src="https://streak-stats.demolab.com?user=Salil2005&theme=default&hide_border=true&background=f5f4ef&ring=c96442&fire=c96442&currStreakLabel=2b2a26" />
+<img
+src="https://streak-stats.demolab.com?user=Salil2005&theme=default&hide_border=true&background=f5f4ef&ring=c96442&fire=c96442&currStreakLabel=2b2a26"
+alt="Salil Gupta's GitHub Contribution Streak"
+/>
 
 </div>
 
----
-
 <div align="center">
 
-*Building, learning, and improving through practical engineering.*
+Building, learning, and improving through practical engineering.
 
 </div>
